@@ -1,0 +1,4 @@
+étape,durée_s,kWh,gCO2eq
+fit::Régression logistique,8.9,0.000103,0.006
+fit::Random Forest,84.0,0.001097,0.061
+fit::XGBoost,25.2,0.000314,0.018

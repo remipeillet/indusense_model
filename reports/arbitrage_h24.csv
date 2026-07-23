@@ -1,0 +1,4 @@
+modèle,PR-AUC (val),AUC (val),durée_s,kWh,gCO2eq
+Random Forest,0.60324,0.77352,84.0,0.0011,0.061
+Régression logistique,0.57423,0.75972,8.9,0.0001,0.006
+XGBoost,0.55829,0.73399,25.2,0.00031,0.018

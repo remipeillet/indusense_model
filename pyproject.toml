@@ -1,0 +1,41 @@
+[project]
+name = "workspace-ia"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "alembic>=1.18.4",
+    "codecarbon>=2.8",
+    "jinja2>=3.1.6",
+    "matplotlib>=3.11.0",
+    "mlflow-skinny>=3.14.0",
+    "optuna>=4.9.0",
+    "pandas>=3.0.3",
+    "psycopg[binary]>=3.3.4",
+    "python-dotenv>=1.2.2",
+    "scikit-learn>=1.9.0",
+    "shap>=0.52.0",
+    "sqlalchemy>=2.0.51",
+    "tensorflow-cpu>=2.21.0",
+    "xgboost>=3.3.0",
+]
+
+[project.scripts]
+indusense = "source.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["source"]
+
+[dependency-groups]
+dev = [
+    "dvc>=3.67.1",
+    "ipykernel>=7.3.0",
+    "markdown>=3.10.2",
+    "nbconvert>=7.17.1",
+    "xhtml2pdf>=0.2.17",
+]

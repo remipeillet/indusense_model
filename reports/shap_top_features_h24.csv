@@ -1,0 +1,11 @@
+,mean_abs_shap,mean_shap
+incident_count_24h,0.0538,-0.0219
+severity_max_24h,0.0329,-0.0084
+temperature_c_mean_24h,0.027,-0.0238
+temperature_c_max_24h,0.0245,-0.0238
+incident_count_12h,0.0125,-0.0104
+severity_max_12h,0.0104,-0.0065
+temperature_c_max_12h,0.0092,-0.0089
+maintenance_count_30d,0.009,-0.0054
+voltage_mean_v_mean_24h,0.0089,-0.0036
+days_since_last_maintenance,0.0079,-0.0047
