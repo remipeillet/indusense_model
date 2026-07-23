@@ -51,8 +51,8 @@ automatique.
 
 ### Model Sources [optional]
 
-- **Repository:** dépôt InduSense, module B7 — `indusense_final/`
-  (pipeline reproductible : `scripts/run_maintenance_pipeline.py`) *(URL à confirmer)*
+- **Repository:** https://github.com/remipeillet/indusense_model — module B7,
+  `indusense_final/` (pipeline reproductible : `scripts/run_maintenance_pipeline.py`)
 - **Paper [optional]:** N/A
 - **Demo [optional]:** N/A
 
@@ -138,7 +138,7 @@ alerte = proba >= 0.20                            # seuil de fonctionnement rete
 - **Source :** table `gold_machine_hourly` de la base InduSense (pipeline médaillon
   bronze → silver → gold), une ligne par machine et par heure.
 - **Nature :** données **simulées / synthétiques** de démonstration (pas des mesures
-  réelles). Période et nombre de machines *(à confirmer)*.
+  réelles) : **15 machines** sur **1 an** de relevés horaires.
 - **Features (71) :** agrégats capteurs sur fenêtres 6/12/24 h (température, pression,
   tension, etc. — moyenne / écart-type / max) + historique de maintenance
   (`incident_count_*`, `severity_max_*`, `maintenance_count_30d`,
